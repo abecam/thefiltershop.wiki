@@ -30,4 +30,4 @@
 
 * Improper Ads: ads that use sexual innuendos or similar. One game in particular very often inundates Youtube videos with such ads, reporting them does nothing.
 
-* Misleading Ads: this are games you get within the game, where they find hidden ways to open the ads store: a fake close button, a super-mini close button where everything else open the shop, a "Play" button, a mini-game within the ads (note that we are rather in support of such ads, it's nice to give an integrated demo) that continue with a fake level that open the shop.
+* Misleading Ads: this are games you get within the game, where they find hidden ways to open the ads store: a fake close button, a super-mini close button where everything else open the shop, a "Play" button, a mini-game within the ads (note that we are rather in support of such ads, it's nice to give an integrated demo) that continue with a fake level that opens the shop.
