@@ -1,5 +1,11 @@
 Welcome to the thefiltershop wiki!
 
+## Development on the filter shop
+
+### Main ideas
+
+### Guideline
+
 ## For Video-Games
 
 [List of filters](Videogames'-Filters)
