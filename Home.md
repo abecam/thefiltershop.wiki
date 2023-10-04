@@ -13,6 +13,7 @@ We store many information (also meta-data) but small ones (so thumbnails, not fu
 ### Guideline
 
 Standard Django with standard Python, following PEP8 when Django does not ask otherwise. When not following PEP8/Django, try as much as possible to refactor to follow it.
+All must be formatted, including generated HTML/CSS or anything (excepted minified JS or such).
 
 First step is to get a minimum viable product, and many tests might be missing as we both build the shop and define it. Once stabilized, the tests should be added.
 
