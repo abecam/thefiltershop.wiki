@@ -16,9 +16,15 @@
 
 * Your time is not worth anything: many F2P games will block your progression between unreasonable waiting times. And of course, you can buy some IAP if you do not want to wait. Always consider that your time is not worthless and what pleasure you get against what effort this game is asking.
 
-* P2W
+* Too many ads: Constant interruptions, multiple time seeing the same ads, ... , until you don't want to touch this game again... F2P stops when there is no playing! So we get that games (most of the time) needs to generate some revenue, and we are for it at the filter shop. But the model is broken. Sadly it is encouraged by many big companies (Google, Unity, ...) and on Mobile it is difficult to sell a premium game when everyone expect something free...
+
+* P2W: You might be able to start playing, but after a while (1) In single player you will probably be blocked by a paywall (see the related filter) and will be forced to pay if you want to win. Some time there are many paywalls, and in the most extreme cases, infinite paywall, meaning that you cannot win whatever you pay but you must continue to pay to progress. See "Your time is not worth anything"...
+(2) In multi-player, you get a major advantage by paying, so that you need to pay yourself if you want to have a chance.
+Games not abusing paywalls and advantage by paying can be fair if they clearly precise that the free experience is a demo, and that you need to pay to get the full experience. In that case, one purchase should unlock the full game, i.e. you don't need to pay anything more to win the game or be competitive. There might be some other items but they should have a minor influence.
 
 * Paywall
+
+* Infinite Paywall
 
 * Unlimited game for no good reason
 
