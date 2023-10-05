@@ -31,3 +31,7 @@ All models with a filters are an Entity. All Entities have a vignettes and some 
 ## For online shops
 
 [List of filters](Online-Shops'-Filters)
+
+## For website
+
+[List of filters](Websites'-Filters)
