@@ -39,3 +39,7 @@ All models with a filters are an Entity. All Entities have a vignettes and some 
 ## For website
 
 [List of filters](Websites'-Filters)
+
+## For general Software
+
+[List of filters](Software's-Filters)
