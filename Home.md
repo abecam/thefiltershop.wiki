@@ -20,9 +20,13 @@ First step is to get a minimum viable product, and many tests might be missing a
 Almost all models derive from a BaseModel, with name, description, and automatic date of creation, date of update and created by.
 All models with a filters are an Entity. All Entities have a vignettes and some images.
 
+[Rules and formulas](General'-Rules)
+
 ## For Video-Games
 
 [List of filters](Videogames'-Filters)
+
+[Rules and formulas](Videogames'-Rules)
 
 ## For physical shops
 
